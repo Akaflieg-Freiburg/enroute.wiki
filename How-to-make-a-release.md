@@ -20,5 +20,7 @@ Compile and upload APK/AAB to Google.
 
 We are required by the GPL to make to source code of Qt available to our users. This can be done as follows.
 
+```bash
 cd <build directory>
 make DistributeQtSource
+```
