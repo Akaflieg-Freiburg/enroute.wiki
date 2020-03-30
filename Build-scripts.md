@@ -1,0 +1,19 @@
+For the developer's convenience, there are several script that help to compile **enroute** for various platforms.
+
+## buildscript-android-debug.sh
+
+This script builds **enroute** for the Android platform in *Debug mode*, for the platforms armeabi-v7a, arm64-v8a, x86 and x86_64.  The script is meant to be run on a linux host. It expects that the current working directory is the root of the source tree (= the same place where the script resides). It also expects that the following environment variables are set.
+
+* **ANDROID_NDK_ROOT** full path to a current installation of an Android NDK bundle
+
+* **ANDROID_SDK_ROOT** full path to a current installation of an Android SDK
+
+* **Qt5_DIR_ANDROID** full path to a binary installation of Qt for Android
+
+On the author's machine, the variable are set in **.bashrc** as follows.
+
+    export ANDROID_NDK_ROOT=/home/kebekus/Software/buildsystems/Android-SDK/ndk-bundle
+    export ANDROID_SDK_ROOT=/home/kebekus/Software/buildsystems/Android-SDK
+    export Qt5_DIR_ANDROID=/home/kebekus/Software/buildsystems/Qt/5.14.1/android
+
+The script will create a directory **build-android-debug** where the binaries will be placed.
