@@ -1,6 +1,6 @@
 For the developer's convenience, there are several script that help to compile **enroute** for various platforms.
 
-## buildscript-android-debug.sh
+## buildscript-android-release.sh
 
 This script builds **enroute** for the Android platform in *Release mode*, as a Multi-Architecture-APK that is ready for upload to the Google Play Store (Note: as of Qt 5.14, there are still issues with the AAB package format). Binaries for the following platforms are included in the APK:
 
@@ -22,6 +22,8 @@ It also expects that the following environment variables are set.
 
 * **Qt5_DIR_ANDROID** full path to a binary installation of Qt for Android
 
+
+#### Sample values
 
 On the author's machine, the following variables are set in **.bashrc**.
 
