@@ -43,4 +43,4 @@ On the author's machine, the following variables are set in **.bashrc**.
 
 ## buildscript-linux-debug.sh
 
-This script builds **enroute flight navigation** for the Linux desktop in *Debug mode*.  Several sanitizers are switched on. The script expects a system-wide Qt development installation, as is commonly found on Linux systems. format) and uses the LLVM compiler suite.  It expects that the current working directory is the root of the source tree (= the same place where the script resides).  The script will create a directory **build-linux-debug** where compilation takes place and where the binaries will be placed.
+This script builds **enroute flight navigation** for the Linux desktop in *Debug mode*.  The **Address Sanitizer" and **Undefined Sanitizer** are switched on. The script expects a system-wide Qt development installation, as is commonly found on Linux systems. format) and uses the LLVM compiler suite.  It expects that the current working directory is the root of the source tree (= the same place where the script resides).  The script will create a directory **build-linux-debug** where compilation takes place and where the binaries will be placed.
