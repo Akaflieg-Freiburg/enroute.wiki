@@ -97,3 +97,19 @@ available on all platforms.
 
 There exists a special CMake target, **generatedSources** that re-builds the
 source files in this directory.
+
+
+## 2.3 Target: flatpak-binary
+
+This target compiles the program as a flatpak package. If required the package
+can then be run or uploaded to flathub.org
+
+
+
+## 2.3 Target: snap-binary
+
+This target compiles the program as a snap package. If required the package
+can then be installed or uploaded to snapcraft.io
+
+
+
