@@ -1,1 +1,1 @@
-**enroute flight navigation** is a project of [Akaflieg Freiburg](https://akaflieg-freiburg.de).
+**Enroute Flight Navigation** is a project of [Akaflieg Freiburg](https://akaflieg-freiburg.de).
