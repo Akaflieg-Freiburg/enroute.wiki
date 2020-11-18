@@ -72,7 +72,7 @@ The author uses Qt Creator to build Android apps.
 To aid development, the **cmake** scripts include a number of non-obvious
 targets.
 
-## 2.1 Target: DistributeQtSource
+## 2.1 Target: distributeQtSource
 
 To comply with legal regulations, we need to make a copy of the Qt sources
 available on the internet. This target does that automatically. Run the
@@ -105,11 +105,28 @@ This target compiles the program as a flatpak package. If required the package
 can then be run or uploaded to flathub.org
 
 
-
-## 2.3 Target: snap-binary
+## 2.4 Target: snap-binary
 
 This target compiles the program as a snap package. If required the package
 can then be installed or uploaded to snapcraft.io
 
+
+## 2.5 Target: flatpak-publish
+
+This target publishes the app on flathub. This requires write access to the flathub repository and is meant to work only on Kebekus's machine.
+
+
+## 2.6 Target: snap-publish
+
+This target publishes the app on snapcraft. This requires write access to the enrouteSnap repository and is meant to work only on Kebekus's machine.
+
+
+## 2.7 Target: publish
+
+This is a convenience target publishes comprises the following
+
+- distributeQtSource
+- flatpak-publish
+- snap-publish
 
 
