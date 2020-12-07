@@ -6,7 +6,7 @@ Update the version number in the file CMakeLists.txt, found in the top-level dir
 
 ## 2. What's new
 
-Update the file src/text/whatsnew.html.in. The content of this file will be shown to the user after an update.
+In the file src/Librarian.cpp, update the text for "whatsnew". The content of this file will be shown to the user after an update.
 
 ## 3. Make release
 
@@ -14,13 +14,6 @@ Make a new release on GitHub.
 
 ## 4. Compile and upload
 
-Compile and upload APK/AAB to Google.
+- Compile and upload APK/AAB to Google.
 
-## 5. Provide Qt source code to users.
-
-We are required by the GPL to make to source code of Qt available to our users. This can be done as follows.
-
-```bash
-cd <build directory>
-make DistributeQtSource
-```
+- Do a "ninja publish" this will upload the new version to flathub and snapcraft, and also upload the Qt sources to our own web site.
