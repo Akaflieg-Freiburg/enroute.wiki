@@ -10,8 +10,11 @@
 - Delete "prefer english"
 - Support flight simulators
 - Support traffic receiver GPS
+- Support barometric altitude
 
 # Still further down
 
+- Work on manual
+- support fastlane metadata / automatic image generation
 - Include manual in app
 - Copy files for Android 11
