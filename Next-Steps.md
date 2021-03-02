@@ -6,11 +6,12 @@
 
 # Further down the line:
 
-- Delete "ground mode"
-- Delete "prefer english"
+- Delete option "ground mode"
+- Delete option "prefer english"
 - Support flight simulators
 - Support traffic receiver GPS
 - Support barometric altitude
+- Use qtattributions
 
 # Still further down
 
