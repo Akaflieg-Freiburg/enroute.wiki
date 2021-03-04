@@ -12,6 +12,7 @@
 - Support traffic receiver GPS
 - Support barometric altitude
 - Use qtattributions
+- Include PayPal link for donations
 
 # Still further down
 
