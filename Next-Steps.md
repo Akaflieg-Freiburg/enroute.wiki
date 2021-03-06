@@ -2,7 +2,6 @@
 
 - WiFi lock on Android
 - Support traffic receiver passwords
-- Fix Huawei crashes on exit
 
 # Further down the line:
 
