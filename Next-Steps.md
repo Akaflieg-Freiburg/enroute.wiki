@@ -1,6 +1,5 @@
 # The following features will be implemented next:
 
-- WiFi lock on Android
 - Support traffic receiver passwords
 
 # Further down the line:
