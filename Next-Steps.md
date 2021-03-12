@@ -1,6 +1,7 @@
 # The following features will be implemented next:
 
 - Support traffic receiver passwords
+- Support multiple IP addresses
 
 # Further down the line:
 
