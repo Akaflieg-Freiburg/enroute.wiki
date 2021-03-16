@@ -1,15 +1,18 @@
 # The following features will be implemented next:
 
-- Support traffic receiver passwords
 - Support multiple IP addresses
+- Show flight level in navbar
+- Re-design navbar
+- Make scale vertical in landscape mode
+- Add traffic/obstacle warnings to GUI
+- Re-design SatNav status dialog
 
 # Further down the line:
 
+- Support traffic receiver passwords
 - Delete option "ground mode"
 - Delete option "prefer english"
 - Support flight simulators
-- Support traffic receiver GPS
-- Support barometric altitude
 - Use qtattributions
 - Include PayPal link for donations
 
