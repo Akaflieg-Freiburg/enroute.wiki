@@ -6,6 +6,7 @@
 - Make scale vertical in landscape mode
 - Add traffic/obstacle warnings to GUI
 - Re-design SatNav status dialog
+- Shrink north button
 
 # Further down the line:
 
