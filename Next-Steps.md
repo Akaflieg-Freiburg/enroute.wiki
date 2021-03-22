@@ -6,6 +6,7 @@
 - Re-design SatNav status dialog
 - Shrink north button
 - Handle narrow display (landscape mode + FLARM warning on)
+- Disable rotation gesture
 
 # Further down the line:
 
