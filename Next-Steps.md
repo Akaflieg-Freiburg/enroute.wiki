@@ -7,6 +7,7 @@
 - Shrink north button
 - Handle narrow display (landscape mode + FLARM warning on)
 - Disable rotation gesture
+- Fix error with own position on window resizing
 
 # Further down the line:
 
