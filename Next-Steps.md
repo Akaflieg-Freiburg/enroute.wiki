@@ -1,12 +1,11 @@
 # The following features will be implemented next:
 
-- Support multiple IP addresses
-- Show flight level in navbar
 - Re-design navbar
 - Make scale vertical in landscape mode
 - Add traffic/obstacle warnings to GUI
 - Re-design SatNav status dialog
 - Shrink north button
+- Handle narrow display (landscape mode + FLARM warning on)
 
 # Further down the line:
 
