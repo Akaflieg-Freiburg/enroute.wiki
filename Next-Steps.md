@@ -2,7 +2,6 @@
 
 - Re-design navbar
 - Make scale vertical in landscape mode
-- Add traffic/obstacle warnings to GUI
 - Re-design SatNav status dialog
 - Shrink north button
 - Handle narrow display (landscape mode + FLARM warning on)
@@ -17,6 +16,7 @@
 - Support flight simulators
 - Use qtattributions
 - Include PayPal link for donations
+- Forward FLARM error messages to user
 
 # Still further down
 
