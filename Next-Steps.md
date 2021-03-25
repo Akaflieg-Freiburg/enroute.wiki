@@ -1,10 +1,6 @@
 # The following features will be implemented next:
 
-- Make scale vertical in landscape mode
 - Re-design SatNav status dialog
-- Shrink north button
-- Handle narrow display (landscape mode + FLARM warning on)
-- Disable rotation gesture
 - Fix error with own position on window resizing
 - Document C++ classes
 
