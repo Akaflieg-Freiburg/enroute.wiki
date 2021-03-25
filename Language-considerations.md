@@ -7,3 +7,11 @@ Strings for the GUI should be short, in order to avoid problems on devices with 
 ## Specific phrases
 
 - We use "Course" (often in the short form "TC" for "True Course") for the direction between two waypoints. We use "Track" (usually in the form "TT" for "True Track") for the actual direction in which the aircraft is flying.
+
+## Units
+
+Units should always be in small letters. We use the following abbreviations.
+
+- km/h: kilometers per hour
+- km: kilometers
+- nm: nautical miles
