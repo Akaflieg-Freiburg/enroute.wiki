@@ -12,6 +12,9 @@ Strings for the GUI should be short, in order to avoid problems on devices with 
 
 Units should always be in small letters. We use the following abbreviations.
 
+- kn: knots
+- km/h: kilometers per hour
+
 - km/h: kilometers per hour
 - km: kilometers
 - nm: nautical miles
