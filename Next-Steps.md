@@ -1,7 +1,6 @@
 # The following features will be implemented next:
 
 - Re-design SatNav status dialog
-- Fix error with own position on window resizing
 - Document C++ classes
 
 # Further down the line:
