@@ -1,6 +1,9 @@
 # The following features will be implemented next:
 
-- Support traffic receiver passwords
+- Android 11 compatibility/Scoped storage
+
+## Further Down the Road
+
 - Delete option "ground mode"
 - Delete option "prefer english"
 - Support flight simulators
@@ -9,9 +12,9 @@
 - Include PayPal link for donations
 - Forward FLARM error messages to user
 
-# Further Down the Road
+## Still further Down the Road
 
+- Support traffic receiver passwords
 - Work on manual
 - support fastlane metadata / automatic image generation
 - Include manual in app
-- Copy files for Android 11
