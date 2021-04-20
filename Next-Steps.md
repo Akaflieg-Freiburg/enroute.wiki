@@ -1,6 +1,5 @@
 # The following features will be implemented next:
 
-- Fix build problems with flatpak
 - Android 11 compatibility/Scoped storage
 
 ## Further Down the Road
