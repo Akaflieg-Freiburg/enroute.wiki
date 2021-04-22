@@ -2,7 +2,6 @@
 
 - Support flight simulators
 - Support SkyEcho2
-- Android 11 compatibility/Scoped storage
 
 
 ## Further Down the Road
