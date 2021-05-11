@@ -6,7 +6,6 @@
 
 ## Further Down the Road
 
-- Use qtattributions
 - Include PayPal link for donations
 - Forward FLARM error messages to the user
 
