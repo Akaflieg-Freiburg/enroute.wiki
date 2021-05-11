@@ -96,7 +96,12 @@ our GIT repository because the tools required to build them are not universally
 available on all platforms.
 
 There exists a special CMake target, **generatedSources** that re-builds the
-source files in this directory.
+source files in this directory. This target will also run the script 
+./generatedSources/generateAttributions.py that will scan the source tree for 
+software and data, and update the texts 
+
+- 3rdParty/enrouteText/manual/04-appendix/licenses_overview.rst
+- generatedSources/generateAttributions.py
 
 
 ## 2.3 Target: flatpak-binary
