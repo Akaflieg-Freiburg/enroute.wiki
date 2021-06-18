@@ -1,16 +1,6 @@
 ## 1. Compilation
 
-**enroute flight navigation** is a fairly large, but fairly standard Qt application that can be build on a standard Linux system. The build relies on **cmake**. The author uses Fedora Linux. Builds on Windows or MacOS hosts has never been attempted.
-
-The GIT repository includes the following submodules, which are all tied into the directory **3rdParty**.
-
-* Google's Material Design Icon set
-
-* Google's Roboto Fonts
-
-* Nitroshare's QHTTPEngine
-
-* Precompiled version of the openSSL libraries for various Android architectures.
+**Enroute flight navigation** is a fairly large, but fairly standard Qt application that can be built on a standard Linux system. The build relies on **cmake**. The author uses Fedora Linux. Builds on Windows or MacOS hosts have never been attempted.
 
 ### 1.1 Building a desktop app
 
@@ -38,7 +28,7 @@ make -j5
 ```
 
 We include a script, **buildscript-linux-debug.sh** that will build a debug
-binary of **enroute** with LLVM's address-sanitizer and undefined-sanitizer
+binary of **Enroute Flight Navigation** with LLVM's address-sanitizer and undefined-sanitizer
 included. The CLANG compiler set must be available.
 
 ```shell
@@ -104,29 +94,36 @@ software and data, and update the texts
 - generatedSources/generateAttributions.py
 
 
-## 2.3 Target: flatpak-binary
+## 2.3 Target: screenshots
+
+This target compiles **Enroute Flight Navigation** and then runs it in demo mode,
+to create screenshots for inclusion in the manual. The screenshots are automatically
+copied to the appropriate subdirectories of 3rdParts/enrouteText/manual.
+
+
+## 2.4 Target: flatpak-binary
 
 This target compiles the program as a flatpak package. If required the package
 can then be run or uploaded to flathub.org
 
 
-## 2.4 Target: snap-binary
+## 2.5 Target: snap-binary
 
 This target compiles the program as a snap package. If required the package
 can then be installed or uploaded to snapcraft.io
 
 
-## 2.5 Target: flatpak-publish
+## 2.6 Target: flatpak-publish
 
 This target publishes the app on flathub. This requires write access to the flathub repository and is meant to work only on Kebekus's machine.
 
 
-## 2.6 Target: snap-publish
+## 2.7 Target: snap-publish
 
 This target publishes the app on snapcraft. This requires write access to the enrouteSnap repository and is meant to work only on Kebekus's machine.
 
 
-## 2.7 Target: publish
+## 2.8 Target: publish
 
 This is a convenience target publishes comprises the following
 
