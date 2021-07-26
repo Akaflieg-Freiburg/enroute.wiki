@@ -8,5 +8,4 @@
 
 - Support traffic receiver passwords
 - Work on manual
-- support fastlane metadata / automatic image generation
-- Include manual in-app
+- support fastlane metadata
