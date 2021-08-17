@@ -2,6 +2,7 @@
 
 - Include PayPal link for donations
 - Forward FLARM error messages to the user
+- Include FLARM/OGN database
 
 
 ## Further Down the Road
