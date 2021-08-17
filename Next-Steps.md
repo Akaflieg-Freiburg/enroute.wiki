@@ -6,6 +6,4 @@
 
 ## Further Down the Road
 
-- Support traffic receiver passwords
-- Work on manual
 - support fastlane metadata
