@@ -15,4 +15,6 @@ Units should always be in small letters. We use the following abbreviations.
 - km: kilometers
 - km/h: kilometers per hour
 - kn: knots
+- mil: statute miles
+- mph: statute miles per hour
 - nm: nautical miles
