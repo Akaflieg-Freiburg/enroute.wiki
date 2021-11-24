@@ -18,3 +18,5 @@ Units should always be in small letters. We use the following abbreviations.
 - mil: statute miles
 - mph: statute miles per hour
 - nm: nautical miles
+
+There is always a space between the number and the unit "1.2 km"
