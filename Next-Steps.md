@@ -1,9 +1,9 @@
 # The following features will be implemented next:
 
 - Include PayPal link for donations
-- check if route loading works
-- explain "Useless Stratux password" in manual
-- add proper icons on android
+- Ensure Qt6 compatibility (except mapboxgl plugin)
+- Fix GPS issue on older devices
+- Fix lag in GPS updates when connected to traffic data receivers
 
 ## Further Down the Road
 
