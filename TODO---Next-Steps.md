@@ -6,6 +6,7 @@
 - [ ] Update manual: onboarding, NOTAMs, map icons
 - [ ] Remove crazy large GIT LTS files from GitHub.
 - [ ] Sync privacy statement in enrouteText with C++ source, ditto for other statements
+- [ ] Wiki/Compilation is outdated
 
 ## Legalese
 
