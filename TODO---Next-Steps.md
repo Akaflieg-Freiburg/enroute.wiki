@@ -18,6 +18,7 @@
 
 - [ ] Fix problems with the upload of auto-generated screenshots for google play
 - [ ] Auto-generation of screenshots conflicts with the onboarding dialog
+- [ ] Auto-generation of screenshots crashes
 
 # New Features
 
