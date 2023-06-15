@@ -11,7 +11,7 @@
 
 ## Legalese
 
-- [ ] Update privacy statement as suggested by Heinz Blochinger
+- [X] Update privacy statement as suggested by Heinz Blochinger
 - [ ] Contact government privacy authorities for comment, as suggested by Heinz Blochinger
 - [ ] Update license as suggested by Simon
 
