@@ -8,6 +8,7 @@
 - [ ] Sync privacy statement in enrouteText with C++ source, ditto for other statements
 - [ ] Wiki/Compilation is outdated
 - [ ] Onboarding dialog does not have a proper title
+- [ ] GitHub-Action "Android" fails.
 
 ## Legalese
 
