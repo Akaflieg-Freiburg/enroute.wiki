@@ -3,7 +3,7 @@
 ## Known issues
 
 - [ ] Generate the sprite sheet automatically
-- [ ] Update manual: onboarding, NOTAMs, map icons
+- [ ] Update manual: NOTAMs, map icons
 - [ ] Remove crazy large GIT LTS files from GitHub.
 - [ ] Sync privacy statement in enrouteText with C++ source, ditto for other statements
 - [ ] Wiki/Compilation is outdated
@@ -25,7 +25,7 @@
 # New Features
 
 - [ ] Include the code of Blochinger
-- [ ] Allow for georeferences approach maps
+- [ ] Allow for georeferenced approach maps
 - [ ] Indicator that maps are being loaded
 - [ ] METAR/TAF rewrite
 - [ ] Exit app on double 'back'
