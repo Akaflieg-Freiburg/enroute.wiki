@@ -8,19 +8,14 @@
 - [ ] Sync privacy statement in enrouteText with C++ source, ditto for other statements
 - [ ] Wiki/Compilation is outdated
 - [ ] Onboarding dialog does not have a proper title
-- [X] GitHub-Actions fail
-- [X] Android artifact not uploaded
 
 ## Legalese
 
-- [X] Update privacy statement as suggested by Heinz Blochinger
 - [ ] Contact government privacy authorities for comment, as suggested by Heinz Blochinger
 
 ## Bug Fixing
 
 - [ ] Fix problems with the upload of auto-generated screenshots for google play
-- [X] Auto-generation of screenshots conflicts with the onboarding dialog
-- [X] Auto-generation of screenshots crashes
 
 # New Features
 
