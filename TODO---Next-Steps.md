@@ -13,10 +13,6 @@
 
 - [ ] Contact government privacy authorities for comment, as suggested by Heinz Blochinger
 
-## Bug Fixing
-
-- [ ] Fix problems with the upload of auto-generated screenshots for google play
-
 # New Features
 
 - [ ] Include the code of Blochinger
