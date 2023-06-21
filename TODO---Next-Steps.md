@@ -8,7 +8,8 @@
 - [ ] Sync privacy statement in enrouteText with C++ source, ditto for other statements
 - [ ] Wiki/Compilation is outdated
 - [ ] Onboarding dialog does not have a proper title
-- [ ] Gray bar at the top of the screen on the desktop, when no route is set
+- [ ] Gray bar at the top of the screen on the desktop when no route is set
+- [ ] Manual refers to wrong app version
 
 ## Legalese
 
