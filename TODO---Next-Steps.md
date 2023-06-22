@@ -9,7 +9,8 @@
 - [ ] Wiki/Compilation is outdated
 - [ ] Onboarding dialog does not have a proper title
 - [ ] Gray bar at the top of the screen on the desktop when no route is set
-- [ ] Manual refers to wrong app version
+- [ ] The manual refers to the wrong app version
+- [ ] Page "Maps and Data": The headline "Manually Installed" is not properly translated.
 
 ## Legalese
 
