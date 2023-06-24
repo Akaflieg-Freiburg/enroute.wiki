@@ -12,6 +12,10 @@
 - [ ] The manual refers to the wrong app version
 - [ ] Page "Maps and Data": The headline "Manually Installed" is not properly translated.
 
+## Propaganda
+
+- [ ] Prepare press notices for iOS version
+
 ## Legalese
 
 - [ ] Contact government privacy authorities for comment, as suggested by Heinz Blochinger
