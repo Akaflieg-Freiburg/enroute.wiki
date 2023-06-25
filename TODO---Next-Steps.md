@@ -20,6 +20,7 @@
 ## Legalese
 
 - [ ] Contact government privacy authorities for comment, as suggested by Heinz Blochinger. **Status** Blöchinger is organizing this.
+- [ ] Provide translations of the privacy statement
 
 # New Features
 
