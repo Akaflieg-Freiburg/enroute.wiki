@@ -11,10 +11,11 @@
 - [ ] Gray bar at the top of the screen on the desktop when no route is set
 - [X] The manual refers to the wrong app version
 - [ ] Page "Maps and Data": The headline "Manually Installed" is not properly translated.
+- [ ] Option "Disable hill-shading" should be removed from the next app version.
 
 ## Propaganda
 
-- [ ] Prepare press notices for iOS version
+- [ ] Prepare press notices for the iOS version
 - [ ] Request help with promotional graphics and explainer videos
 
 ## Legalese
@@ -28,7 +29,7 @@
 - [ ] Allow for georeferenced approach maps
 - [ ] Indicator that maps are being loaded
 - [ ] METAR/TAF rewrite
-- [ ] Exit app on double 'back'
+- [ ] Exit app on double 'back.'
 - [ ] https://www.qt.io/blog/qt-for-android-storage-updates
 - [ ] https://www.qt.io/blog/deploying-to-linux-with-cmake
 
