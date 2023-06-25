@@ -9,20 +9,21 @@
 - [ ] Wiki/Compilation is outdated
 - [ ] Onboarding dialog does not have a proper title
 - [ ] Gray bar at the top of the screen on the desktop when no route is set
-- [ ] The manual refers to the wrong app version
+- [X] The manual refers to the wrong app version
 - [ ] Page "Maps and Data": The headline "Manually Installed" is not properly translated.
 
 ## Propaganda
 
 - [ ] Prepare press notices for iOS version
+- [ ] Request help with promotional graphics and explainer videos
 
 ## Legalese
 
-- [ ] Contact government privacy authorities for comment, as suggested by Heinz Blochinger
+- [ ] Contact government privacy authorities for comment, as suggested by Heinz Blochinger. **Status** Blöchinger is organizing this.
 
 # New Features
 
-- [ ] Include the code of Blochinger
+- [ ] Include the code of Blochinger. **Status** in work
 - [ ] Allow for georeferenced approach maps
 - [ ] Indicator that maps are being loaded
 - [ ] METAR/TAF rewrite
@@ -39,6 +40,7 @@
 - [ ] Safe area funktioniert manchmal manchmal nicht (glaube wenn App im Hintergrund war)
 - [ ] Xcode warnt vor Memory leaks (verschiedene Stellen)
 - [ ] Strings in PlatformAdaptor_iOS.cpp are not presented to the translators
+- [ ] iOS needs to associate OpenAir files with Enroute
 
 ## Legalese
 
