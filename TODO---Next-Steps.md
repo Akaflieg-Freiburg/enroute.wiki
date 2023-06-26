@@ -54,3 +54,7 @@
 - [ ] Import and Export
 - [ ] Update manual to mention iOS along with Android
 - [ ] Offline manual
+
+# Linux
+
+- [ ] Add flite voice to flatpak distribution
