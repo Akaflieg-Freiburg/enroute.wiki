@@ -8,7 +8,7 @@
 - [ ] Sync privacy statement in enrouteText with C++ source, ditto for other statements
 - [ ] Wiki/Compilation is outdated
 - [ ] Onboarding dialog does not have a proper title
-- [ ] Gray bar at the top of the screen on the desktop when no route is set
+- [X] Gray bar at the top of the screen on the desktop when no route is set
 - [X] The manual refers to the wrong app version
 - [ ] Page "Maps and Data": The headline "Manually Installed" is not properly translated.
 - [ ] Option "Disable hill-shading" should be removed from the next app version.
@@ -20,12 +20,12 @@
 
 ## Legalese
 
-- [ ] Contact government privacy authorities for comment, as suggested by Heinz Blochinger. **Status** Blöchinger is organizing this.
+- [ ] Contact government privacy authorities for comment, as suggested by Heinz Blochinger. **Status:** Blöchinger is organizing this; authority has been contacted.
 - [ ] Provide translations of the privacy statement
 
 # New Features
 
-- [ ] Include the code of Blochinger. **Status** in work
+- [X] Include the code of Blochinger. **Status:** ready to roll out
 - [ ] Allow for georeferenced approach maps
 - [ ] Indicator that maps are being loaded
 - [ ] METAR/TAF rewrite
