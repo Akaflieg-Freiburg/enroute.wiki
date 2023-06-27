@@ -32,6 +32,8 @@
 - [ ] Exit app on double 'back.'
 - [ ] https://www.qt.io/blog/qt-for-android-storage-updates
 - [ ] https://www.qt.io/blog/deploying-to-linux-with-cmake
+- [ ] Add Paypal donation page
+- [ ] Upgrade to Qt6.5+
 
 
 # iOS
