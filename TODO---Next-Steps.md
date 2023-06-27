@@ -29,7 +29,7 @@
 
 # New Features
 
-- [X] Include the code of Blochinger. **Status:** The feature is ready to roll out.
+- [X] Include the code of Blochinger for OpenAir support. **Status:** The feature is ready to roll out.
 - [ ] Allow for georeferenced approach maps
 - [ ] Indicator that maps are being loaded
 - [ ] METAR/TAF rewrite
