@@ -3,7 +3,6 @@
 ## Known issues
 
 - [ ] Generate the sprite sheet automatically
-- [ ] Update manual: NOTAMs, map icons
 - [ ] Remove crazy large GIT LTS files from GitHub.
 - [ ] Sync privacy statement in enrouteText with C++ source, ditto for "donations," "authors," and other statements
 - [ ] The Wiki-page "Compilation" is outdated
@@ -16,6 +15,8 @@
 
 - [X] The manual refers to the wrong app version
 - [ ] Explain support for SafeSky
+- [ ] Update manual: NOTAMs
+- [ ] Update manual: map icons
 
 ## Propaganda
 
