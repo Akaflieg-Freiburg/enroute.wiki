@@ -6,12 +6,16 @@
 - [ ] Update manual: NOTAMs, map icons
 - [ ] Remove crazy large GIT LTS files from GitHub.
 - [ ] Sync privacy statement in enrouteText with C++ source, ditto for other statements
-- [ ] Wiki/Compilation is outdated
-- [ ] Onboarding dialog does not have a proper title
+- [ ] The Wiki-page "Compilation" is outdated
+- [ ] The onboarding dialog does not have a proper title
 - [X] Gray bar at the top of the screen on the desktop when no route is set
-- [X] The manual refers to the wrong app version
 - [ ] Page "Maps and Data": The headline "Manually Installed" is not properly translated.
 - [ ] Option "Disable hill-shading" should be removed from the next app version.
+
+## Manual
+
+- [X] The manual refers to the wrong app version
+- [ ] Explain support for SafeSky
 
 ## Propaganda
 
@@ -25,7 +29,7 @@
 
 # New Features
 
-- [X] Include the code of Blochinger. **Status:** ready to roll out
+- [X] Include the code of Blochinger. **Status:** The feature is ready to roll out.
 - [ ] Allow for georeferenced approach maps
 - [ ] Indicator that maps are being loaded
 - [ ] METAR/TAF rewrite
@@ -34,7 +38,7 @@
 - [ ] https://www.qt.io/blog/deploying-to-linux-with-cmake
 - [ ] Add Paypal donation page
 - [ ] Upgrade to Qt6.5+
-
+- [ ] Explain support for SafeSky in GUI
 
 # iOS
 
