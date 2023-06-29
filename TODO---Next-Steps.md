@@ -14,7 +14,7 @@
 ## Manual
 
 - [X] The manual refers to the wrong app version
-- [ ] Explain support for SafeSky
+- [X] Explain support for SafeSky
 - [ ] Update manual: NOTAMs
 - [ ] Update manual: map icons
 
@@ -39,7 +39,7 @@
 - [ ] https://www.qt.io/blog/deploying-to-linux-with-cmake
 - [ ] Add Paypal donation page
 - [ ] Upgrade to Qt6.5+
-- [ ] Explain support for SafeSky in GUI
+- [X] Explain support for SafeSky in GUI
 
 # iOS
 
