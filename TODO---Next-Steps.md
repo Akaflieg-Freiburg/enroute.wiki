@@ -40,6 +40,7 @@
 - [ ] Add Paypal donation page
 - [ ] Upgrade to Qt6.5+
 - [X] Explain support for SafeSky in GUI
+- [ ] list traffic on info page
 
 # iOS
 
