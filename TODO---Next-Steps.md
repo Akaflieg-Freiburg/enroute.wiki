@@ -50,8 +50,8 @@
 - [ ] Crash beim Start wenn App lange inaktiv war (Zugriff auf Speicher)
 - [ ] Safe area funktioniert manchmal manchmal nicht (glaube wenn App im Hintergrund war)
 - [ ] Xcode warnt vor Memory leaks (verschiedene Stellen)
-- [ ] Strings in PlatformAdaptor_iOS.cpp are not presented to the translators
-- [ ] iOS needs to associate OpenAir files with Enroute
+- [X] Strings in PlatformAdaptor_iOS.cpp are not presented to the translators
+- [X] iOS needs to associate OpenAir files with Enroute
 
 ## Legalese
 
