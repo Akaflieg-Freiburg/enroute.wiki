@@ -21,7 +21,7 @@
 ## Propaganda
 
 - [ ] Prepare press notices for the iOS version
-- [ ] Request help with promotional graphics and explainer videos
+- [X] Request help with promotional graphics and explainer videos
 
 ## Legalese
 
