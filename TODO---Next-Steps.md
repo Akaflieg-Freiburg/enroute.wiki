@@ -23,6 +23,7 @@
 
 - [ ] Prepare press notices for the iOS version
 - [X] Request help with promotional graphics and explainer videos
+- [ ] Update description in Google Play: maps are updated daily
 
 ## Legalese
 
