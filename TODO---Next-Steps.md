@@ -10,6 +10,7 @@
 - [X] Gray bar at the top of the screen on the desktop when no route is set
 - [ ] Page "Maps and Data": The headline "Manually Installed" is not properly translated.
 - [ ] Option "Disable hill-shading" should be removed from the next app version.
+- [ ] Investigate why SafeSky traffic is shown without five-minute-bar
 
 ## Manual
 
