@@ -38,10 +38,10 @@
 - [ ] Exit app on double 'back.'
 - [ ] https://www.qt.io/blog/qt-for-android-storage-updates
 - [ ] https://www.qt.io/blog/deploying-to-linux-with-cmake
-- [ ] Add Paypal donation page
+- [ ] Add Paypal donation page. **Status:** implemented in feature branch, web site and manual pending
 - [ ] Upgrade to Qt6.5+
 - [X] Explain support for SafeSky in GUI
-- [ ] list traffic on info page
+- [ ] list traffic on the info page
 
 # iOS
 
