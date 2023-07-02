@@ -11,12 +11,13 @@
 - [ ] Page "Maps and Data": The headline "Manually Installed" is not properly translated.
 - [X] Option "Disable hill-shading" should be removed from the next app version.
 - [ ] Investigate why SafeSky traffic is shown without five-minute-bar
-- [ ] Connection to AT1 breaks once in a while, though no problem with other devices. Need to experiment with higher timeout values.
+- [ ] Connection to AT1 breaks once in a while, though no problem with other devices. We need to experiment with higher timeout values.
 
 ## Manual
 
 - [X] The manual refers to the wrong app version
 - [X] Explain support for SafeSky
+- [ ] Add picture with SafeSky/Enroute side-by-side
 - [ ] Update manual: NOTAMs
 - [ ] Update manual: map icons
 
