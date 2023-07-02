@@ -5,13 +5,13 @@
 - [ ] Generate the sprite sheet automatically
 - [ ] Remove crazy large GIT LTS files from GitHub.
 - [ ] Sync privacy statement in enrouteText with C++ source, ditto for "donations," "authors," and other statements
-- [ ] The Wiki-page "Compilation" is outdated
+- [ ] The Wiki page "Compilation" is outdated
 - [ ] The onboarding dialog does not have a proper title
 - [X] Gray bar at the top of the screen on the desktop when no route is set
 - [ ] Page "Maps and Data": The headline "Manually Installed" is not properly translated.
 - [X] Option "Disable hill-shading" should be removed from the next app version.
 - [ ] Investigate why SafeSky traffic is shown without five-minute-bar
-- [ ] Connection to AT1 breaks once in a while, though no problem with other devices. We need to experiment with higher timeout values.
+- [ ] Connection to AT1 breaks once in a while, though I see no problems with other devices. We might need to experiment with higher timeout values.
 
 ## Manual
 
