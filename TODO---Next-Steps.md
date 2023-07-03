@@ -7,16 +7,12 @@
 - [ ] Sync privacy statement in enrouteText with C++ source, ditto for "donations," "authors," and other statements
 - [ ] The Wiki page "Compilation" is outdated
 - [ ] The onboarding dialog does not have a proper title
-- [X] Gray bar at the top of the screen on the desktop when no route is set
 - [ ] Page "Maps and Data": The headline "Manually Installed" is not properly translated.
-- [X] Option "Disable hill-shading" should be removed from the next app version.
 - [ ] Investigate why SafeSky traffic is shown without five-minute-bar
 - [ ] Connection to AT1 breaks once in a while, though I see no problems with other devices. We might need to experiment with higher timeout values.
 
 ## Manual
 
-- [X] The manual refers to the wrong app version
-- [X] Explain support for SafeSky
 - [ ] Add picture with SafeSky/Enroute side-by-side
 - [ ] Update manual: NOTAMs
 - [ ] Update manual: map icons
@@ -24,7 +20,6 @@
 ## Propaganda
 
 - [ ] Prepare press notices for the iOS version
-- [X] Request help with promotional graphics and explainer videos
 - [ ] Update description in Google Play: maps are updated daily
 
 ## Legalese
@@ -34,16 +29,14 @@
 
 # New Features
 
-- [X] Include the code of Blochinger for OpenAir support. **Status:** The feature is ready to roll out.
 - [ ] Allow for georeferenced approach maps
 - [ ] Indicator that maps are being loaded
 - [ ] METAR/TAF rewrite
 - [ ] Exit app on double 'back.'
 - [ ] https://www.qt.io/blog/qt-for-android-storage-updates
 - [ ] https://www.qt.io/blog/deploying-to-linux-with-cmake
-- [ ] Add Paypal donation page. **Status:** implemented in feature branch, web site and manual pending
+- [ ] Add Paypal donation page. **Status:** implemented in the feature branch. Not implemented in the website and the manual.
 - [ ] Upgrade to Qt6.5+
-- [X] Explain support for SafeSky in GUI
 - [ ] list traffic on the info page
 
 # iOS
@@ -53,8 +46,6 @@
 - [ ] Crash beim Start wenn App lange inaktiv war (Zugriff auf Speicher)
 - [ ] Safe area funktioniert manchmal manchmal nicht (glaube wenn App im Hintergrund war)
 - [ ] Xcode warnt vor Memory leaks (verschiedene Stellen)
-- [X] Strings in PlatformAdaptor_iOS.cpp are not presented to the translators
-- [X] iOS needs to associate OpenAir files with Enroute
 
 ## Legalese
 
