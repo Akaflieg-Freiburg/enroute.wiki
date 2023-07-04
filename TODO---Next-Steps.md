@@ -35,7 +35,7 @@
 - [ ] Exit app on double 'back.'
 - [ ] https://www.qt.io/blog/qt-for-android-storage-updates
 - [ ] https://www.qt.io/blog/deploying-to-linux-with-cmake
-- [ ] Add Paypal donation page. **Status:** implemented in the feature branch. Not implemented in the website and the manual.
+- [ ] Add Paypal donation page. **Status:** Waiting for approval from PayPal. Text assets are implemented in the feature branch of 'enroute' and 'enrouteText.' Not implemented in the website.
 - [ ] Upgrade to Qt6.5+
 - [ ] list traffic on the info page
 
