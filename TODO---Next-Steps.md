@@ -17,6 +17,7 @@
 - [X] Add picture with SafeSky/Enroute side-by-side
 - [ ] Update manual: NOTAMs
 - [ ] Update manual: map icons
+- [ ] Update Jekyll
 
 ## Propaganda
 
