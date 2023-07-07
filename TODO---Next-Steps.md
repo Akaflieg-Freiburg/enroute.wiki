@@ -12,6 +12,11 @@
 - [ ] Connection to AT1 breaks once in a while, though I see no problems with other devices. We might need to experiment with higher timeout values.
 - [ ] Traffic objects need fields for 'barometric height' and 'geometric height.' Relative heights should only be computed between heights of the same type.
 
+## Build System
+
+- [ ] Add GitHub actions for iOS
+- [ ] Add GitHub actions for Windows
+
 ## Manual
 
 - [X] Add picture with SafeSky/Enroute side-by-side
