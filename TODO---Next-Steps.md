@@ -18,6 +18,7 @@
 - [ ] Update manual: NOTAMs
 - [ ] Update manual: map icons
 - [ ] Update Jekyll
+- [ ] Think about barometric/geometric height in SafeSky, and perhaps add a clear warning.
 
 ## Propaganda
 
