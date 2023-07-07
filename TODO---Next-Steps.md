@@ -8,12 +8,12 @@
 - [ ] The Wiki page "Compilation" is outdated
 - [ ] The onboarding dialog does not have a proper title
 - [ ] Page "Maps and Data": The headline "Manually Installed" is not properly translated.
-- [ ] Investigate why SafeSky traffic is shown without five-minute-bar
+- [X] Investigate why SafeSky traffic is shown without a five-minute bar. Solution: faulty GDL90 sentences from SafeSky. SafeSky reports traffic with 'true heading' instead of 'true track.' The SafeSky developers have been informed.
 - [ ] Connection to AT1 breaks once in a while, though I see no problems with other devices. We might need to experiment with higher timeout values.
 
 ## Manual
 
-- [ ] Add picture with SafeSky/Enroute side-by-side
+- [X] Add picture with SafeSky/Enroute side-by-side
 - [ ] Update manual: NOTAMs
 - [ ] Update manual: map icons
 
@@ -35,7 +35,7 @@
 - [ ] Exit app on double 'back.'
 - [ ] https://www.qt.io/blog/qt-for-android-storage-updates
 - [ ] https://www.qt.io/blog/deploying-to-linux-with-cmake
-- [ ] Add Paypal donation page. **Status:** Waiting for approval from PayPal. Text assets are implemented in the feature branch of 'enroute' and 'enrouteText.' Not implemented in the website.
+- [X] Add Paypal donation page. **Status:** Waiting for approval from PayPal. Text assets are implemented in the feature branch of 'enroute' and 'enrouteText.' Not implemented in the website.
 - [ ] Upgrade to Qt6.5+
 - [ ] list traffic on the info page
 
