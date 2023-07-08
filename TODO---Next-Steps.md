@@ -12,6 +12,7 @@
 - [ ] Connection to AT1 breaks once in a while, though I see no problems with other devices. We might need to experiment with higher timeout values.
 - [ ] Traffic objects need fields for 'barometric height' and 'geometric height.' Relative heights should only be computed between heights of the same type.
 - [ ] Notifications are super-ugly in dark mode
+- [ ] QML: Page DataManager; error dialogs are not loaded because of faulty file paths
 
 ## Build System
 
