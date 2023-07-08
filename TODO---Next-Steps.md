@@ -11,6 +11,7 @@
 - [X] Investigate why SafeSky traffic is shown without a five-minute bar. Solution: faulty GDL90 sentences from SafeSky. SafeSky reports traffic with 'true heading' instead of 'true track.' The SafeSky developers have been informed.
 - [ ] Connection to AT1 breaks once in a while, though I see no problems with other devices. We might need to experiment with higher timeout values.
 - [ ] Traffic objects need fields for 'barometric height' and 'geometric height.' Relative heights should only be computed between heights of the same type.
+- [ ] Notifications are super-ugly in dark mode
 
 ## Build System
 
