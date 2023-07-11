@@ -6,7 +6,6 @@
 - [ ] Remove crazy large GIT LTS files from GitHub.
 - [ ] Sync privacy statement in enrouteText with C++ source, ditto for "donations," "authors," and other statements
 - [ ] The Wiki page "Compilation" is outdated
-- [ ] The onboarding dialog does not have a proper title
 - [ ] Page "Maps and Data": The headline "Manually Installed" is not properly translated.
 - [ ] Connection to AT1 breaks occasionally, though I see no problems with other devices. We might need to experiment with higher timeout values.
 - [ ] Traffic objects need fields for 'barometric height' and 'geometric height.' Relative heights should only be computed between heights of the same type.
