@@ -47,12 +47,6 @@
 
 # iOS
 
-## Known issues
-
-- [ ] Crash beim Start wenn App lange inaktiv war (Zugriff auf Speicher)
-- [ ] Safe area funktioniert manchmal manchmal nicht (glaube wenn App im Hintergrund war)
-- [ ] Xcode warnt vor Memory leaks (verschiedene Stellen)
-
 ## Legalese
 
 - [ ] Add a 'donation' page that complies with Apple policies
@@ -60,7 +54,6 @@
 
 ## Not yet implemented
 
-- [ ] Import and Export
 - [ ] Update manual to mention iOS along with Android
 - [ ] Offline manual
 
