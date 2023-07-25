@@ -43,7 +43,7 @@
 - [ ] https://www.qt.io/blog/deploying-to-linux-with-cmake
 - [ ] Upgrade to Qt6.5+
 - [ ] list traffic on the info page
-- [ ] Use sensors to compute cabin height and density height
+- [x] Use sensors to compute cabin height and density height
 
 # iOS
 
