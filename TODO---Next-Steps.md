@@ -23,13 +23,16 @@
 
 ## Propaganda
 
-- Prepare press notices for the iOS version
+- [ ] Prepare press notices for the iOS version
   - [ ] Adler: contacted, no answer yet
   - [ ] Aerokurier: contacted, no answer yet
   - [ ] Aerorevue: contacted, no answer yet
+  - [ ] BSG Medien/Toni Ganzmann: contacted, no answer yet
+  - [ ] Der Lilienthaler: contacted, no answer yet
+  - [ ] Fliegermagazin: contacted, no answer yet
   - [x] Luftsport: contacted, will publish a notice in Oct/Nov issue
   - [ ] Luftsport in Bayern: contacted, no answer yet
-  - [ ] Toni Ganzmann/BSG Medien: contacted, no answer yet
+  - [ ] Luftsportmagazin: contacted, no answer yet
 - [ ] Update description in Google Play: maps are updated daily
 
 ## Legalese
