@@ -25,6 +25,7 @@
 
 - [ ] Prepare press notices for the iOS version
   - [ ] Adler: contacted, no answer yet
+  - [ ] aeroclub.at: contacted, no answer yet
   - [ ] Aerokurier: contacted, no answer yet
   - [ ] Aerorevue: contacted, no answer yet
   - [ ] BSG Medien/Toni Ganzmann: contacted, no answer yet
