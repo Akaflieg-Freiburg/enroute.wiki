@@ -2,7 +2,7 @@
 
 ## Known issues
 
-- [ ] Generate the sprite sheet automatically
+- [x] Generate the sprite sheet automatically
 - [ ] Remove crazy large GIT LTS files from GitHub.
 - [ ] Sync privacy statement in enrouteText with C++ source, ditto for "donations," "authors," and other statements
 - [ ] The Wiki page "Compilation" is outdated
