@@ -29,8 +29,9 @@
   - [ ] Aerorevue: contacted, no answer yet
   - [ ] BSG Medien/Toni Ganzmann: contacted, no answer yet
   - [ ] Der Lilienthaler: contacted, no answer yet
-  - [x] DHV-Info: contacted, will publish a short note on their web site
+  - [x] DHV-Info: contacted, will publish a short note on their website
   - [ ] DULV-Info: contacted, no answer yet
+  - [ ] flieger.new: contacted, no answer yet
   - [ ] Fliegermagazin: contacted, no answer yet
   - [x] Luftsport: contacted, will publish a notice in Oct/Nov issue
   - [ ] Luftsport in Bayern: contacted, no answer yet
