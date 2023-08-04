@@ -34,8 +34,8 @@
   - [ ] DULV-Info: contacted, no answer yet
   - [ ] flieger.new: contacted, no answer yet
   - [ ] Fliegermagazin: contacted, no answer yet
-  - [x] Luftsport: contacted, will publish a notice in Oct/Nov issue
-  - [ ] Luftsport in Bayern: contacted, no answer yet
+  - [x] Luftsport: contacted, will publish an article in Oct/Nov issue
+  - [x] Luftsport in Bayern: contacted, will publish an article in 03/2023
   - [ ] Luftsportmagazin: contacted, no answer yet
 - [ ] Update description in Google Play: maps are updated daily
 
