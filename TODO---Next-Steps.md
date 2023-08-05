@@ -24,7 +24,7 @@
 ## Propaganda
 
 - [ ] Prepare press notices for the iOS version
-  - [ ] Adler: contacted, no answer yet
+  - [x] Adler: contacted, article will be published in October issue
   - [ ] aeroclub.at: contacted, no answer yet
   - [ ] Aerokurier: contacted, no answer yet
   - [ ] Aerorevue: contacted, no answer yet
