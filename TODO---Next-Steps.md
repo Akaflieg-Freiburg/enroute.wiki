@@ -32,7 +32,7 @@
   - [ ] Der Lilienthaler: contacted, no answer yet
   - [x] DHV-Info: contacted, will publish a short note on their website
   - [ ] DULV-Info: contacted, no answer yet
-  - [ ] flieger.new: contacted, no answer yet
+  - [x] flieger.news: contacted, will publish the article
   - [ ] Fliegermagazin: contacted, no answer yet
   - [x] Luftsport: contacted, will publish an article in Oct/Nov issue
   - [x] Luftsport in Bayern: contacted, will publish an article in 03/2023
