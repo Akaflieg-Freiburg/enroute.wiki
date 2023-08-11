@@ -32,7 +32,7 @@
   - [ ] Der Lilienthaler: contacted, no answer yet
   - [x] DHV-Info: contacted, will publish a short note on their website
   - [ ] DULV-Info: contacted, no answer yet
-  - [x] flieger.news: contacted, will publish the article
+  - [x] flieger.news: https://www.flieger.news/enroute-flight-navigation-jetzt-auch-auf-apple-geraeten
   - [x] Fliegermagazin: contacted, no answer yet. Ganzman has written for "Fliegermagazin"
   - [x] Luftsport: contacted, will publish an article in Oct/Nov issue
   - [x] Luftsport in Bayern: contacted, will publish an article in 03/2023
