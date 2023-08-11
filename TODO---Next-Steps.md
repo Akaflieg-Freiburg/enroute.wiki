@@ -28,12 +28,12 @@
   - [ ] aeroclub.at: contacted, no answer yet
   - [ ] Aerokurier: contacted, no answer yet
   - [ ] Aerorevue: contacted, no answer yet
-  - [ ] BSG Medien/Toni Ganzmann: contacted, no answer yet
+  - [x] BSG Medien/Toni Ganzmann: Ganzman has written for "Flügel" and "Fliegermagazin"
   - [ ] Der Lilienthaler: contacted, no answer yet
   - [x] DHV-Info: contacted, will publish a short note on their website
   - [ ] DULV-Info: contacted, no answer yet
   - [x] flieger.news: contacted, will publish the article
-  - [ ] Fliegermagazin: contacted, no answer yet
+  - [x] Fliegermagazin: contacted, no answer yet. Ganzman has written for "Fliegermagazin"
   - [x] Luftsport: contacted, will publish an article in Oct/Nov issue
   - [x] Luftsport in Bayern: contacted, will publish an article in 03/2023
   - [ ] Luftsportmagazin: contacted, no answer yet
