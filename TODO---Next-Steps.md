@@ -19,7 +19,6 @@
 
 - [ ] Update manual: NOTAMs
 - [ ] Update manual: map icons
-- [ ] Update Jekyll
 
 ## Propaganda
 
@@ -41,8 +40,8 @@
 
 ## Legalese
 
-- [ ] Contact government privacy authorities for comment, as suggested by Heinz Blochinger. **Status:** Blöchinger is organizing this; authority has been contacted.
-- [ ] Provide translations of the privacy statement
+- [x] Contact government privacy authorities for comment, as suggested by Heinz Blochinger. **Status:** Blöchinger is organizing this; authority has been contacted.
+- [x] Provide translations of the privacy statement
 
 # New Features
 
