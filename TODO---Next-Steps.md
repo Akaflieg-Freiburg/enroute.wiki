@@ -4,7 +4,7 @@
 
 - [x] Generate the sprite sheet automatically
 - [ ] Remove crazy large GIT LTS files from GitHub.
-- [ ] Sync privacy statement in enrouteText with C++ source, ditto for "donations," "authors," and other statements
+- [x] Sync privacy statement in enrouteText with C++ source, ditto for "donations," "authors," and other statements
 - [ ] The Wiki page "Compilation" is outdated
 - [ ] Page "Maps and Data": The headline "Manually Installed" is not properly translated.
 - [ ] Connection to AT1 breaks occasionally, though I see no problems with other devices. We might need to experiment with higher timeout values.
@@ -24,7 +24,7 @@
 ## Propaganda
 
 - [ ] Prepare press notices for the iOS version
-  - [x] Adler: contacted, article will be published in October issue
+  - [x] Adler: contacted, the article will be published in the October issue
   - [ ] aeroclub.at: contacted, no answer yet
   - [ ] Aerokurier: contacted, no answer yet
   - [ ] Aerorevue: contacted, no answer yet
