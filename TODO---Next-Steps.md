@@ -2,6 +2,8 @@
 
 ## Known issues
 
+- [ ] VORs not shown in moving map
+- [ ] Pressure height not shown in info page
 - [x] Generate the sprite sheet automatically
 - [ ] Remove crazy large GIT LTS files from GitHub.
 - [x] Sync privacy statement in enrouteText with C++ source, ditto for "donations," "authors," and other statements
