@@ -2,7 +2,7 @@
 
 ## Known issues
 
-- [ ] VORs not shown in moving map
+- [x] VORs not shown in moving map
 - [ ] Pressure height not shown in info page
 - [x] Generate the sprite sheet automatically
 - [ ] Remove crazy large GIT LTS files from GitHub.
