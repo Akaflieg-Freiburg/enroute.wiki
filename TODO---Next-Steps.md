@@ -29,12 +29,13 @@
   - [ ] aeroclub.at: contacted, no answer yet
   - [ ] Aerokurier: contacted, no answer yet
   - [ ] Aerorevue: contacted, no answer yet
-  - [x] BSG Medien/Toni Ganzmann: Ganzman has written for "Flügel" and "Fliegermagazin"
+  - [x] BSG Medien/Toni Ganzmann: Ganzman has written for "Flügel" and "Fliegermagazin".
   - [ ] Der Lilienthaler: contacted, no answer yet
   - [x] DHV-Info: contacted, will publish a short note on their website
   - [ ] DULV-Info: contacted, no answer yet
   - [x] flieger.news: https://www.flieger.news/enroute-flight-navigation-jetzt-auch-auf-apple-geraeten
   - [x] Fliegermagazin: contacted, no answer yet. Ganzman has written for "Fliegermagazin"
+  - [x] Flügel: Ganzman has written for "Flügel".
   - [x] Luftsport: contacted, will publish an article in Oct/Nov issue
   - [x] Luftsport in Bayern: contacted, will publish an article in 03/2023
   - [ ] Luftsportmagazin: contacted, no answer yet
@@ -56,6 +57,7 @@
 - [ ] Upgrade to Qt6.5+
 - [ ] list traffic on the info page
 - [x] Use sensors to compute cabin height and density height
+- [ ] Consider air humidity when computing density height
 
 # iOS
 
