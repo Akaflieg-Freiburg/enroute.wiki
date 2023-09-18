@@ -34,6 +34,7 @@
 - [ ] Upgrade to Qt6.5+
 - [ ] list traffic on the info page
 - [ ] Consider air humidity when computing density height
+- [ ] Unify API for file reading classes in geomaps/*
 
 # iOS
 
