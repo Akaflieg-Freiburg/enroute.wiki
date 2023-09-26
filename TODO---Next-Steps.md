@@ -7,6 +7,7 @@
 - [ ] The Wiki page "Compilation" is outdated
 - [ ] Page "Maps and Data": The headline "Manually Installed" is not translated correctly.
 - [ ] Connection to AT1 breaks occasionally, though I see no problems with other devices. We might need to experiment with higher timeout values.
+- [ ] Need to check if file sharing still works … can I send a flight route via Bluetooth to another device?
 
 
 ## Build System
