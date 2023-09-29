@@ -28,7 +28,6 @@
 
 # New Features
 
-- [X] Allow for georeferenced approach maps
 - [ ] Indicator that maps are being loaded
 - [ ] METAR/TAF rewrite
 - [ ] Exit app on double 'back.'
