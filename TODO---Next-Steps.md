@@ -14,6 +14,7 @@
 
 - [ ] Add GitHub actions for iOS
 - [ ] Add GitHub actions for Windows
+- [ ] Generate binaries of MacOS (and tell Michael Paus once we are done)
 
 ## Manual
 
