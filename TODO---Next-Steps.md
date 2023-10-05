@@ -6,7 +6,8 @@
 - [ ] The Wiki page "Compilation" is outdated
 - [ ] Page "Maps and Data": The headline "Manually Installed" is not translated correctly.
 - [ ] Connection to AT1 breaks occasionally, though I see no problems with other devices. We might need to experiment with higher timeout values.
-
+- [ ] Pull in Bloechinger's new code for GeoTIFF produced by GDAL
+- [ ] Pull in Bloechinger's new code to read names out of GeoTIFF files
 
 ## Build System
 
