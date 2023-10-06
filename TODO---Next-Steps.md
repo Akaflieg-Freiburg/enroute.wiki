@@ -22,10 +22,6 @@
 - [ ] Update manual: report errors
 - [ ] Evaluate MKDocs in lieu of sphinx
 
-## Propaganda
-
-- [ ] Update description in Google Play: Maps are updated daily
-
 # New Features
 
 - [ ] Indicator that maps are being loaded
