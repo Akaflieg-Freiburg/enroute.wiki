@@ -2,17 +2,15 @@
 
 ## Known issues
 
-- [ ] Pressure height not shown on the info page
 - [ ] The Wiki page "Compilation" is outdated
 - [ ] Page "Maps and Data": The headline "Manually Installed" is not translated correctly.
 - [ ] Connection to AT1 breaks occasionally, though I see no problems with other devices. We might need to experiment with higher timeout values.
-- [ ] Pull in Bloechinger's new code to read names out of GeoTIFF files
 
 ## Build System
 
 - [ ] Add GitHub actions for iOS
 - [ ] Add GitHub actions for Windows
-- [ ] Generate binaries of MacOS (and tell Michael Paus once we are done)
+- [ ] Generate binaries for MacOS (and tell Michael Paus once we are done)
 
 ## Manual
 
