@@ -16,7 +16,6 @@
 
 - [ ] Update manual: NOTAMs
 - [ ] Update manual: map icons
-- [ ] Update manual: report errors
 - [ ] Evaluate MKDocs in lieu of sphinx
 
 # New Features
