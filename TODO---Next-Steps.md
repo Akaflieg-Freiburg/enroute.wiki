@@ -14,7 +14,6 @@
 
 ## Manual
 
-- [ ] Update manual: NOTAMs
 - [ ] Evaluate MKDocs in lieu of sphinx
 
 # New Features
