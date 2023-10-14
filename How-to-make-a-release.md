@@ -16,4 +16,4 @@ Make a new release on GitHub.
 
 - Compile and upload APK/AAB to Google.
 
-- Do a "ninja publish" this will upload the new version to flathub and snapcraft, and also upload the Qt sources to our own web site.
+- Do a "ninja publish" this will upload the new version to flathub, and also upload the Qt sources to our own web site.
