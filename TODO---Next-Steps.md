@@ -21,6 +21,7 @@
 
 # New Features
 
+- [ ] Renaming of VACs
 - [ ] Indicator that maps are being loaded
 - [ ] METAR/TAF rewrite
 - [ ] Exit app on double 'back.'
