@@ -15,6 +15,10 @@
 
 - [ ] Evaluate MKDocs in lieu of sphinx
 
+## Propaganda
+
+- [ ] Add markdown file for the organization "Akaflieg Freiburg"
+
 # New Features
 
 - [ ] Indicator that maps are being loaded
