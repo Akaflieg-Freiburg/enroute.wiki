@@ -22,7 +22,13 @@
 
 # New Features
 
-- [ ] Renaming of VACs
+- [ ] Use new QML Global Object
+  - [ ] Use global toast
+  - [ ] Use global dialog loader
+  - [ ] Delete all other dialog loaders
+  - [ ] Load more dialogs instead of constructing them
+- [ ] Update LongTextDialog to set an automatic OK button
+- [x] Renaming of VACs
 - [ ] Indicator that maps are being loaded
 - [ ] METAR/TAF rewrite
 - [ ] Exit app on double 'back.'
