@@ -19,7 +19,8 @@
 
 ## Propaganda
 
-- [ ] Add markdown file for the organization "Akaflieg Freiburg"
+- [x] Add markdown file for the organization "Akaflieg Freiburg"
+- [ ] List awards that Enroute has won
 
 # New Features
 
