@@ -5,6 +5,7 @@
 - [ ] The Wiki page "Compilation" is outdated
 - [ ] Connection to AT1 breaks occasionally, though I see no problems with other devices. We might need to experiment with higher timeout values.
 - [ ] Fix error messages in enrouteServer/python scripts
+- [ ] GitHub actions for Linux/Android fail
 
 ## Build System
 
