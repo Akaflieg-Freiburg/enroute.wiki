@@ -7,7 +7,6 @@
 - [ ] Fix error messages in enrouteServer/python scripts
 - [ ] GitHub actions for Linux/Android fail
 - [ ] Investigate user complaints about connections to traffic receivers
-- [x] Warning: volume was registered multiple times by following Cpp classes:  Units::Pressure, Units::Volume
 
 ## Build System
 
@@ -21,26 +20,27 @@
 
 ## Propaganda
 
-- [x] Add markdown file for the organization "Akaflieg Freiburg"
 - [ ] List awards that Enroute has won
 
 # New Features
 
-- [ ] Use new QML Global Object
-  - [ ] Use global toast
-  - [ ] Use global dialog loader
-  - [ ] Delete all other dialog loaders
-  - [ ] Load more dialogs instead of constructing them
-- [ ] Update LongTextDialog to set an automatic OK button
-- [x] Renaming of VACs
 - [ ] Indicator that maps are being loaded
-- [ ] METAR/TAF rewrite
 - [ ] Exit app on double 'back.'
 - [ ] https://www.qt.io/blog/qt-for-android-storage-updates
 - [ ] https://www.qt.io/blog/deploying-to-linux-with-cmake
 - [ ] Upgrade to Qt6.5+
 - [ ] list traffic on the info page
 - [ ] Consider air humidity when computing density height
+
+## Optimizations/Cleanup
+
+- [ ] METAR/TAF rewrite
+- [ ] Use new QML Global Object
+  - [ ] Use global toast
+  - [ ] Use global dialog loader
+  - [ ] Delete all other dialog loaders
+  - [ ] Load more dialogs instead of constructing them
+- [ ] Update LongTextDialog to set an automatic OK button
 - [ ] Unify API for file reading classes in geomaps/*
 
 # iOS
