@@ -7,7 +7,7 @@
 - [ ] Fix error messages in enrouteServer/python scripts
 - [ ] GitHub actions for Linux/Android fail
 - [ ] Investigate user complaints about connections to traffic receivers
-- [ ] Warning: volume was registered multiple times by following Cpp classes:  Units::Pressure, Units::Volume
+- [x] Warning: volume was registered multiple times by following Cpp classes:  Units::Pressure, Units::Volume
 
 ## Build System
 
