@@ -7,12 +7,15 @@
 - [ ] Fix error messages in enrouteServer/python scripts
 - [ ] GitHub actions for Linux/Android fail
 - [ ] Investigate user complaints about connections to traffic receivers
+- [ ] Manual zoom in Qt6.6 feels sluggish
 
 ## Build System
 
 - [ ] Add GitHub actions for iOS
 - [ ] Add GitHub actions for Windows
 - [ ] Generate binaries for MacOS (and tell Michael Paus once we are done)
+- [ ] Need documentation of enrouteDependencies
+- [ ] Fix flathub build problems
 
 ## Manual
 
