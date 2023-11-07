@@ -31,8 +31,10 @@
 - [ ] Exit app on double 'back.'
 - [ ] https://www.qt.io/blog/qt-for-android-storage-updates
 - [ ] https://www.qt.io/blog/deploying-to-linux-with-cmake
-- [ ] Upgrade to Qt6.5+
-- [ ] list traffic on the info page
+- [ ] Upgrade to Qt6.6+
+  - [ ] Build FlatPak für Qt6.6
+  - [ ] Update GitHub Actions for Linux, MacOS, Android
+- [ ] Show list traffic on the info page
 - [ ] Consider air humidity when computing density height
 
 ## Optimizations/Cleanup
