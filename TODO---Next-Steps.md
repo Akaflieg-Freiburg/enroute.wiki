@@ -37,10 +37,10 @@
   - [ ] Build FlatPak für Qt6.6
   - [ ] Update GitHub Actions for Linux, MacOS, Android
   - [ ] Utilize new Qt installation mechanism
-  - [ ] Set correct min/max API levels
+  - [x] Set correct min/max API levels
   - [x] Fix scrolling problems in the main menu (scroll in the menu will scroll the map)
   - [ ] Fix sluggish zoom gesture
-  - [ ] When showing VAC: North Arrow is too much down
+  - [x] When showing VAC: North Arrow is too much down
   - [x] Fix ugly rounded edges in the main menu
 - [ ] Show the list of traffic on the info page
 - [ ] Consider air humidity when computing density height
