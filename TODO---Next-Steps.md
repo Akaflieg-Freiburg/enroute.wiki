@@ -41,6 +41,7 @@
   - [ ] Fix scrolling problems in the main menu (scroll in the menu will scroll the map)
   - [ ] Fix sluggish zoom gesture
   - [ ] When showing VAC: North Arrow is too much down
+  - [ ] Fix ugly rounded edges in main menu
 - [ ] Show the list of traffic on the info page
 - [ ] Consider air humidity when computing density height
 
