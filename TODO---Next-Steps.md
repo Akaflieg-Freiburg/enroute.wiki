@@ -34,6 +34,7 @@
 - [ ] https://www.qt.io/blog/qt-for-android-storage-updates
 - [ ] https://www.qt.io/blog/deploying-to-linux-with-cmake
 - [ ] Upgrade to Qt6.6+
+  - [ ] Rotation Gesture does not work 
   - [ ] Build FlatPak für Qt6.6
   - [ ] Update GitHub Actions for Linux, MacOS, Android
   - [ ] Utilize new Qt installation mechanism
