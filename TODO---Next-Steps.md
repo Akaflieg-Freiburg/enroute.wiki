@@ -40,7 +40,8 @@
   - [ ] Set correct min/max API levels
   - [ ] Fix scrolling problems in the main menu (scroll in the menu will scroll the map)
   - [ ] Fix sluggish zoom gesture
-- [ ] Show list of traffic on the info page
+  - [ ] When showing VAC: North Arrow is too much down
+- [ ] Show the list of traffic on the info page
 - [ ] Consider air humidity when computing density height
 
 ## Optimizations/Cleanup
