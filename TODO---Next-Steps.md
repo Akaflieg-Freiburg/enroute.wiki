@@ -15,7 +15,7 @@
 - [ ] Add GitHub actions for Windows
 - [ ] Generate binaries for MacOS (and tell Michael Paus once we are done)
 - [ ] Need documentation of enrouteDependencies
-- [ ] Fix flathub build problems
+- [x] Fix flathub build problems
 - [ ] Cleanup messy CMake files
 - [ ] Document scripts in enrouteDependencies
 
