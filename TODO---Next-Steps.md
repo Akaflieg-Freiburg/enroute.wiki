@@ -16,6 +16,7 @@
 - [ ] Generate binaries for MacOS (and tell Michael Paus once we are done)
 - [ ] Need documentation of enrouteDependencies
 - [ ] Fix flathub build problems
+- [ ] Cleanup messy CMake files
 
 ## Manual
 
@@ -34,7 +35,11 @@
 - [ ] Upgrade to Qt6.6+
   - [ ] Build FlatPak für Qt6.6
   - [ ] Update GitHub Actions for Linux, MacOS, Android
-- [ ] Show list traffic on the info page
+  - [ ] Utilize new Qt installation mechanism
+  - [ ] Set correct min/max API levels
+  - [ ] Fix scrolling problems in the main menu (scroll in the menu will scroll the map)
+  - [ ] Fix sluggish zoom gesture
+- [ ] Show list of traffic on the info page
 - [ ] Consider air humidity when computing density height
 
 ## Optimizations/Cleanup
