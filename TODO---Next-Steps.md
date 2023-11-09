@@ -7,7 +7,6 @@
 - [ ] Fix error messages in enrouteServer/python scripts
 - [ ] GitHub actions for Linux/Android fail
 - [ ] Investigate user complaints about connections to traffic receivers
-- [ ] Manual zoom in Qt6.6 feels sluggish
 
 ## Build System
 
@@ -32,15 +31,14 @@
 - [ ] Indicator that maps are being loaded
 - [ ] Exit app on double 'back.'
 - [ ] https://www.qt.io/blog/qt-for-android-storage-updates
-- [ ] https://www.qt.io/blog/deploying-to-linux-with-cmake
 - [ ] Upgrade to Qt6.6+
-  - [ ] Rotation Gesture does not work 
+  - [ ] https://www.qt.io/blog/deploying-to-linux-with-cmake
+  - [x] Rotation Gesture does not work 
   - [ ] Build FlatPak für Qt6.6
   - [ ] Update GitHub Actions for Linux, MacOS, Android
-  - [ ] Utilize new Qt installation mechanism
   - [x] Set correct min/max API levels
   - [x] Fix scrolling problems in the main menu (scroll in the menu will scroll the map)
-  - [ ] Fix sluggish zoom gesture
+  - [x] Fix sluggish zoom gesture
   - [x] When showing VAC: North Arrow is too much down
   - [x] Fix ugly rounded edges in the main menu
 - [ ] Show the list of traffic on the info page
