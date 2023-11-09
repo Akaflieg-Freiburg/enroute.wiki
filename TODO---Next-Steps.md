@@ -32,6 +32,7 @@
 - [ ] Exit app on double 'back.'
 - [ ] https://www.qt.io/blog/qt-for-android-storage-updates
 - [ ] Upgrade to Qt6.6+
+  - [ ] Evaluate AppImage generation
   - [ ] https://www.qt.io/blog/deploying-to-linux-with-cmake
   - [x] Rotation Gesture does not work 
   - [ ] Build FlatPak für Qt6.6
