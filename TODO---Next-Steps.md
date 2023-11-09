@@ -59,6 +59,10 @@
 
 # iOS
 
+## AppStore
+
+- [ ] Provide country boundary file
+
 ## Legalese
 
 - [ ] Add a 'donation' page that complies with Apple policies
