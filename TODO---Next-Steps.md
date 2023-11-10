@@ -16,7 +16,7 @@
 - [ ] Need documentation of enrouteDependencies
 - [x] Fix flathub build problems
 - [ ] Cleanup messy CMake files
-- [ ] Document scripts in enrouteDependencies
+- [x] Document scripts in enrouteDependencies
 
 ## Manual
 
