@@ -32,6 +32,8 @@
 - [ ] Exit app on double 'back.'
 - [ ] https://www.qt.io/blog/qt-for-android-storage-updates
 - [ ] Upgrade to Qt6.6+
+  - [ ] Find the correct Gradle settings and make sure the minimum API is set correctly
+  - [ ] Work on CMake policy warnings when compiling for Android
   - [ ] Evaluate AppImage generation on Linux
   - [ ] Evaluate DMG generation on MacOS
   - [ ] Make use of new CMake installation features, https://www.qt.io/blog/deploying-to-linux-with-cmake
