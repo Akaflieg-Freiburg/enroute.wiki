@@ -4,7 +4,7 @@
 
 - [ ] The Wiki page "Compilation" is outdated
 - [ ] Connection to AT1 breaks occasionally, though I see no problems with other devices. We might need to experiment with higher timeout values.
-- [ ] Fix error messages in enrouteServer/python scripts
+- [X] Fix error messages in enrouteServer/python scripts
 - [ ] GitHub actions for Linux/Android fail
 - [ ] Investigate user complaints about connections to traffic receivers
 
@@ -14,9 +14,9 @@
 - [ ] Add GitHub actions for Windows
 - [ ] Generate binaries for MacOS (and tell Michael Paus once we are done)
 - [ ] Need documentation of enrouteDependencies
-- [x] Fix flathub build problems
+- [ ] Fix flathub build problems
 - [ ] Cleanup messy CMake files
-- [x] Document scripts in enrouteDependencies
+- [ ] Document scripts in enrouteDependencies
 
 ## Manual
 
@@ -32,19 +32,13 @@
 - [ ] Exit app on double 'back.'
 - [ ] https://www.qt.io/blog/qt-for-android-storage-updates
 - [ ] Upgrade to Qt6.6+
-  - [ ] Find the correct Gradle settings and make sure the minimum API is set correctly
-  - [ ] Work on CMake policy warnings when compiling for Android
   - [ ] Evaluate AppImage generation on Linux
   - [ ] Evaluate DMG generation on MacOS
   - [ ] Make use of new CMake installation features, https://www.qt.io/blog/deploying-to-linux-with-cmake
-  - [x] Rotation Gesture does not work 
   - [ ] Build FlatPak für Qt6.6
-  - [ ] Update GitHub Actions for Linux, MacOS, Android
-  - [x] Set correct min/max API levels
-  - [x] Fix scrolling problems in the main menu (scroll in the menu will scroll the map)
-  - [x] Fix sluggish zoom gesture
-  - [x] When showing VAC: North Arrow is too much down
-  - [x] Fix ugly rounded edges in the main menu
+  - [ ] Update GitHub Actions for Linux
+  - [ ] Update GitHub Actions for MacOS
+  - [ ] Update GitHub Actions for Android
 - [ ] Show the list of traffic on the info page
 - [ ] Consider air humidity when computing density height
 
