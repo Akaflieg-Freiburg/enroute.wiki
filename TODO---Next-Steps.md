@@ -14,9 +14,9 @@
 - [ ] Add GitHub actions for Windows
 - [ ] Generate binaries for MacOS (and tell Michael Paus once we are done)
 - [ ] Need documentation of enrouteDependencies
-- [ ] Fix flathub build problems
+- [x] Fix flathub build problems
 - [ ] Cleanup messy CMake files
-- [ ] Document scripts in enrouteDependencies
+- [x] Document scripts in enrouteDependencies
 
 ## Manual
 
@@ -32,11 +32,11 @@
 - [ ] Exit app on double 'back.'
 - [ ] https://www.qt.io/blog/qt-for-android-storage-updates
 - [ ] Upgrade to Qt6.6+
-  - [ ] Evaluate AppImage generation on Linux
+  - [x] Evaluate AppImage generation on Linux
   - [ ] Evaluate DMG generation on MacOS
-  - [ ] Make use of new CMake installation features, https://www.qt.io/blog/deploying-to-linux-with-cmake
-  - [ ] Build FlatPak für Qt6.6
-  - [ ] Update GitHub Actions for Linux
+  - [x] Make use of new CMake installation features, https://www.qt.io/blog/deploying-to-linux-with-cmake
+  - [x] Build FlatPak für Qt6.6
+  - [x] Update GitHub Actions for Linux
   - [ ] Update GitHub Actions for MacOS
   - [ ] Update GitHub Actions for Android
 - [ ] Show the list of traffic on the info page
