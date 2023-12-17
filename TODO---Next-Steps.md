@@ -4,7 +4,6 @@
 
 - [ ] The Wiki page "Compilation" is outdated
 - [ ] Connection to AT1 breaks occasionally, though I see no problems with other devices. We might need to experiment with higher timeout values.
-- [ ] GitHub actions for Linux/Android fail
 - [ ] Investigate user complaints about connections to traffic receivers
 
 ## Build System
