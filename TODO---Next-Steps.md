@@ -4,7 +4,6 @@
 
 - [ ] The Wiki page "Compilation" is outdated
 - [ ] Connection to AT1 breaks occasionally, though I see no problems with other devices. We might need to experiment with higher timeout values.
-- [X] Fix error messages in enrouteServer/python scripts
 - [ ] GitHub actions for Linux/Android fail
 - [ ] Investigate user complaints about connections to traffic receivers
 
@@ -14,9 +13,7 @@
 - [ ] Add GitHub actions for Windows
 - [ ] Generate binaries for MacOS (and tell Michael Paus once we are done)
 - [ ] Need documentation of enrouteDependencies
-- [x] Fix flathub build problems
 - [ ] Cleanup messy CMake files
-- [x] Document scripts in enrouteDependencies
 
 ## Manual
 
@@ -32,13 +29,9 @@
 - [ ] Exit app on double 'back.'
 - [ ] https://www.qt.io/blog/qt-for-android-storage-updates
 - [ ] Upgrade to Qt6.6+
-  - [x] Evaluate AppImage generation on Linux
   - [ ] Evaluate DMG generation on MacOS
-  - [x] Make use of new CMake installation features, https://www.qt.io/blog/deploying-to-linux-with-cmake
-  - [x] Build FlatPak für Qt6.6
-  - [x] Update GitHub Actions for Linux
   - [ ] Update GitHub Actions for MacOS
-  - [ ] Update GitHub Actions for Android
+  - [ ] Update GitHub Actions for iOS
 - [ ] Show the list of traffic on the info page
 - [ ] Consider air humidity when computing density height
 
@@ -54,6 +47,12 @@
 - [ ] Unify API for file reading classes in geomaps/*
 
 # iOS
+
+## Features
+
+- [ ] Provide offline manual
+- [ ] Use iOS style
+- [ ] Read log files
 
 ## AppStore
 
