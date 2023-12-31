@@ -16,7 +16,7 @@
 
 ## Manual
 
-- [ ] Evaluate MKDocs in lieu of sphinx
+- [ ] Update manual and move it to new repository
 
 ## Propaganda
 
