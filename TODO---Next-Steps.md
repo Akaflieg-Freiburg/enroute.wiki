@@ -14,9 +14,6 @@
 - [ ] Need documentation of enrouteDependencies
 - [ ] Cleanup messy CMake files
 
-## Manual
-
-- [ ] Update manual and move it to new repository
 
 ## Propaganda
 
@@ -24,6 +21,7 @@
 
 # New Features
 
+- [ ] Check if the internal HTTP server is really needed.
 - [ ] Indicator that maps are being loaded
 - [ ] Exit app on double 'back.'
 - [ ] https://www.qt.io/blog/qt-for-android-storage-updates
