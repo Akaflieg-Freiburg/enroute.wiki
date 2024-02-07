@@ -2,7 +2,6 @@
 
 ## Known issues
 
-- [ ] qrc:/qml/dialogs/RenameVACDialog.qml:48:9: QML MyTextField: Binding loop detected for property "implicitWidth"
 - [ ] Dialog "Import Waypoint Data" - must use global dialog loader
 - [ ] Dialog "Import Waypoint Library" - must use global dialog loader
 - [ ] Dialog "Import Trip Kit" - must use global dialog loader
