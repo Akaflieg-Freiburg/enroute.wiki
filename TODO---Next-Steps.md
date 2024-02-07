@@ -2,7 +2,6 @@
 
 ## Known issues
 
-- [ ] qrc:/qml/dialogs/AircraftSaveDialog.qml:120: ReferenceError: text is not defined
 - [ ] qrc:/qml/dialogs/RenameVACDialog.qml:48:9: QML MyTextField: Binding loop detected for property "implicitWidth"
 - [ ] Dialog "Import Waypoint Data" - must use global dialog loader
 - [ ] Dialog "Import Waypoint Library" - must use global dialog loader
