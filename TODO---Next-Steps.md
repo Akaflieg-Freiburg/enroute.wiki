@@ -5,6 +5,7 @@
 - [ ] Dialog "Import Waypoint Data" - must use global dialog loader
 - [ ] Dialog "Import Waypoint Library" - must use global dialog loader
 - [ ] Dialog "Import Trip Kit" - must use global dialog loader
+- [ ] Check why TripKit import is so slow!
 - [ ] The Wiki page "Compilation" is outdated
 - [ ] Connection to AT1 breaks occasionally, though I see no problems with other devices. We might need to experiment with higher timeout values.
 - [ ] Investigate user complaints about connections to traffic receivers
