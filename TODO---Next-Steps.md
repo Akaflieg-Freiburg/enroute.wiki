@@ -10,7 +10,7 @@
 - [ ] The Wiki page "Compilation" is outdated
 - [ ] Connection to AT1 breaks occasionally, though I see no problems with other devices. We might need to experiment with higher timeout values.
 - [ ] Investigate user complaints about connections to traffic receivers
-- [ ] MBTILES: if "minzoom" and "maxzoom" values are not given explicitly, then the program should generate meaningful values from the "tiles" table
+
 
 ## Build System
 
