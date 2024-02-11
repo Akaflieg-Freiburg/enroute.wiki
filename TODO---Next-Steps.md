@@ -2,6 +2,7 @@
 
 ## Known issues
 
+- [ ] Export menu entries don't work under macOS
 - [ ] qrc:/qml/dialogs/WaypointDescription.qml:394:13: QML ColumnLayout: Layout polish loop detected for QQuickColumnLayout(0x6000268fe2b0, parent=0x60000d789e80, geometry=0,0 512x198). Aborting after two iterations. 
 - [ ] Dialog "Import Waypoint Data" - must use global dialog loader
 - [ ] Dialog "Import Waypoint Library" - must use global dialog loader
