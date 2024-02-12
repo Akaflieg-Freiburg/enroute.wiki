@@ -21,6 +21,7 @@
 - [ ] Generate binaries for MacOS (and tell Michael Paus once we are done)
 - [ ] Need documentation of enrouteDependencies
 - [ ] Cleanup messy CMake files
+- [ ] https://www.qt.io/blog/revisited-i18n-with-cmake
 
 
 ## Propaganda
