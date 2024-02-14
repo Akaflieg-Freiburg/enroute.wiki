@@ -16,7 +16,7 @@
 
 ## Build System
 
-- [ ] Fix CHake System
+- [ ] Fix flathub builds System
 - [ ] Add GitHub actions for iOS
 - [ ] Add GitHub actions for Windows
 - [ ] Generate binaries for MacOS (and tell Michael Paus once we are done)
