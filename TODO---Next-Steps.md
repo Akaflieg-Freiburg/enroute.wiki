@@ -2,6 +2,7 @@
 
 ## Known issues
 
+- [ ] Check that CUP file import still works under iOS and macOS!
 - [ ] Use proper concurrency for TripKit import
 - [ ] W enroute_flight_navigation: qrc:/qml/dialogs/WaypointEditor.qml:121:13: QML WordWrappingItemDelegate: Binding loop detected for property "implicitHeight"
 - [ ] Export menu entries don't work under macOS
