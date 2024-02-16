@@ -33,7 +33,9 @@
 
 # New Features
 
-- [ ] Check if the internal HTTP server is really needed.
+- [ ] Inject NOTAMs via GeoJSON for better GUI performance.
+- [ ] Show NOTAM airspaces.
+- [ ] Check if the internal HTTP server is needed.
 - [ ] Indicator that maps are being loaded
 - [ ] Exit app on double 'back.'
 - [ ] https://www.qt.io/blog/qt-for-android-storage-updates
