@@ -2,7 +2,6 @@
 
 ## Known issues
 
-- [ ] Check that CUP file import still works under iOS and macOS!
 - [ ] Use proper concurrency for TripKit import
 - [ ] W enroute_flight_navigation: qrc:/qml/dialogs/WaypointEditor.qml:121:13: QML WordWrappingItemDelegate: Binding loop detected for property "implicitHeight"
 - [ ] Export menu entries don't work under macOS
@@ -10,7 +9,6 @@
 - [ ] Dialog "Import Waypoint Data" - must use global dialog loader
 - [ ] Dialog "Import Waypoint Library" - must use global dialog loader
 - [ ] Dialog "Import Trip Kit" - must use global dialog loader
-- [ ] **Investigate why deletion of VACs is so slow!**
 - [ ] The Wiki page "Compilation" is outdated
 - [ ] Connection to AT1 breaks occasionally, though I see no problems with other devices. We might need to experiment with higher timeout values.
 - [ ] Investigate user complaints about connections to traffic receivers
@@ -25,6 +23,9 @@
 - [ ] Need documentation of enrouteDependencies
 - [ ] Cleanup messy CMake files
 - [ ] https://www.qt.io/blog/revisited-i18n-with-cmake
+- [ ] Evaluate DMG generation on MacOS
+- [ ] Update GitHub Actions for MacOS
+- [ ] Update GitHub Actions for iOS
 
 
 ## Propaganda
@@ -39,10 +40,6 @@
 - [ ] Indicator that maps are being loaded
 - [ ] Exit app on double 'back.'
 - [ ] https://www.qt.io/blog/qt-for-android-storage-updates
-- [ ] Upgrade to Qt6.6+
-  - [ ] Evaluate DMG generation on MacOS
-  - [ ] Update GitHub Actions for MacOS
-  - [ ] Update GitHub Actions for iOS
 - [ ] Show the list of traffic on the info page
 - [ ] Consider air humidity when computing density height
 
