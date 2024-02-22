@@ -2,6 +2,7 @@
 
 ## Known issues
 
+- [ ] Waypoint Library page: The textfield "Filter" should filter items as we type.
 - [ ] Use proper concurrency for TripKit import
 - [ ] W enroute_flight_navigation: qrc:/qml/dialogs/WaypointEditor.qml:121:13: QML WordWrappingItemDelegate: Binding loop detected for property "implicitHeight"
 - [ ] Export menu entries don't work under macOS
@@ -34,6 +35,7 @@
 
 # New Features
 
+- [ ] Support Google Map Pins
 - [ ] Inject NOTAMs via GeoJSON for better GUI performance.
 - [ ] Show NOTAM airspaces.
 - [ ] Check if the internal HTTP server is needed.
