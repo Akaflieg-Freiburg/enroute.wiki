@@ -2,6 +2,7 @@
 
 ## Known issues
 
+- [ ] Cleanup ShareActivity JAVA code
 - [ ] Waypoint Library page: The textfield "Filter" should filter items as we type.
 - [ ] Use proper concurrency for TripKit import
 - [ ] W enroute_flight_navigation: qrc:/qml/dialogs/WaypointEditor.qml:121:13: QML WordWrappingItemDelegate: Binding loop detected for property "implicitHeight"
