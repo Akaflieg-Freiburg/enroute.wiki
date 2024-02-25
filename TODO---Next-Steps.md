@@ -37,6 +37,7 @@
 # New Features
 
 - [ ] Support Google Map Pins
+- [ ] Support Google Plus Codes
 - [ ] Inject NOTAMs via GeoJSON for better GUI performance.
 - [ ] Show NOTAM airspaces.
 - [ ] Check if the internal HTTP server is needed.
