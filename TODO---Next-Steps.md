@@ -2,6 +2,8 @@
 
 ## Known issues
 
+- [ ] No app icon under macOS
+- [ ] No decent menu entries under macOS
 - [ ] Clean up messy import manager code, separate between file and URL imports.
 - [ ] Cleanup ShareActivity JAVA code
 - [ ] Waypoint Library page: The textfield "Filter" should filter items as we type.
