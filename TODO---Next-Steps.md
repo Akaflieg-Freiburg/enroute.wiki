@@ -39,6 +39,7 @@
 
 # New Features
 
+- [ ] Support geo URLs
 - [ ] Support Google Map Pins
 - [ ] Support Google Plus Codes
 - [ ] Inject NOTAMs via GeoJSON for better GUI performance.
