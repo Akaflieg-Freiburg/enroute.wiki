@@ -2,8 +2,6 @@
 
 ## Known issues
 
-- [ ] Flight Route Editor: Do not offer to 'reverse route' when only one item in the route.
-- [ ] Clean up messy import manager code, separate between file and URL imports.
 - [ ] Cleanup ShareActivity JAVA code
 - [ ] Waypoint Library page: The textfield "Filter" should filter items as we type.
 - [ ] Use proper concurrency for TripKit import
