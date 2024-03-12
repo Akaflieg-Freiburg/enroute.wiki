@@ -39,8 +39,6 @@
 
 - [ ] No app icon under macOS
 - [ ] No decent menu entries under macOS
-- [ ] Support geo URLs
-- [ ] Support Google Map Pins
 - [ ] Support Google Plus Codes
 - [ ] Inject NOTAMs via GeoJSON for better GUI performance.
 - [ ] Show NOTAM airspaces.
