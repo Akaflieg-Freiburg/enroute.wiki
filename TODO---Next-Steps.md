@@ -19,13 +19,9 @@
 
 - [ ] Fix flathub builds
 - [ ] Add GitHub actions for iOS
-- [ ] Add GitHub actions for Windows
-- [ ] Generate binaries for MacOS (and tell Michael Paus once we are done)
 - [ ] Cleanup messy CMake files
 - [ ] https://www.qt.io/blog/revisited-i18n-with-cmake
-- [ ] Evaluate DMG generation on MacOS
-- [ ] Update GitHub Actions for MacOS
-- [ ] Update GitHub Actions for iOS
+
 
 
 ## Propaganda
