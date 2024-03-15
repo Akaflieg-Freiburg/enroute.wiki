@@ -2,6 +2,7 @@
 
 ## Known issues
 
+- [ ] Support more GeoTIFF formats
 - [ ] Cleanup ShareActivity JAVA code
 - [ ] Waypoint Library page: The textfield "Filter" should filter items as we type.
 - [ ] Use proper concurrency for TripKit import
@@ -18,7 +19,6 @@
 ## Build System
 
 - [ ] Fix flathub builds
-- [ ] Add GitHub actions for iOS
 - [ ] Cleanup messy CMake files
 - [ ] https://www.qt.io/blog/revisited-i18n-with-cmake
 
@@ -50,7 +50,6 @@
   - [ ] Delete all other dialog loaders
   - [ ] Load more dialogs instead of constructing them
 - [ ] Update LongTextDialog to set an automatic OK button
-- [ ] Unify API for file reading classes in geomaps/*
 
 # iOS
 
