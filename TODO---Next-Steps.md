@@ -29,6 +29,7 @@
 
 # New Features
 
+- [ ] Add a monitor feature to Settings/Data connection, which would be useful for debugging.
 - [ ] No decent menu entries under macOS
 - [ ] Support Google Plus Codes
 - [ ] Inject NOTAMs via GeoJSON for better GUI performance.
@@ -56,7 +57,6 @@
 
 ## Features
 
-- [ ] Provide offline manual
 - [ ] Use iOS style
 - [ ] Read log files
 
@@ -72,7 +72,6 @@
 ## Not yet implemented
 
 - [ ] Update manual to mention iOS along with Android
-- [ ] Offline manual
 
 # Linux
 
