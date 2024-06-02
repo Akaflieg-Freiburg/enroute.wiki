@@ -45,6 +45,7 @@
 
 ## Optimizations/Cleanup
 
+- [ ] Use Qt's bindings for C++
 - [ ] METAR/TAF rewrite
 - [ ] Use new QML Global Object
   - [ ] Use global toast
