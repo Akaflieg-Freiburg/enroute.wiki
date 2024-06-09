@@ -11,21 +11,18 @@
 - [ ] Dialog "Import Waypoint Library" - must use global dialog loader
 - [ ] Dialog "Import Trip Kit" - must use global dialog loader
 - [ ] The Wiki page "Compilation" is outdated
-- [ ] Connection to AT1 breaks occasionally, though I see no problems with other devices. We might need to experiment with higher timeout values.
-- [ ] Investigate user complaints about connections to traffic receivers
 
 
 ## Build System
 
 - [ ] Fix flathub builds
 - [ ] Cleanup messy CMake files
-- [ ] https://www.qt.io/blog/revisited-i18n-with-cmake
-
 
 
 ## Propaganda
 
 - [ ] List awards that Enroute has won
+
 
 # New Features
 
