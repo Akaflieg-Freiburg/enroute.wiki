@@ -29,7 +29,6 @@
 - [ ] Add a monitor feature to Settings/Data connection, which would be useful for debugging.
 - [ ] No decent menu entries under macOS
 - [ ] Support Google Plus Codes
-- [ ] Inject NOTAMs via GeoJSON for better GUI performance.
 - [ ] Show NOTAM airspaces.
 - [ ] Indicator that maps are being loaded
 - [ ] Exit app on double 'back.'
