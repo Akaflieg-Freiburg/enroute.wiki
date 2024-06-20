@@ -15,7 +15,7 @@
 
 ## Build System
 
-- [ ] Fix flathub builds
+- [ ] Fix flathub linter warnings
 - [ ] Cleanup messy CMake files
 
 
