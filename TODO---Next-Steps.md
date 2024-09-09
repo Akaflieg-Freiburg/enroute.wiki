@@ -17,16 +17,18 @@
 
 - [ ] Fix flathub linter warnings
 - [ ] Cleanup messy CMake files
+- [ ] Fix speech problems on flathub
 
 
 ## Propaganda
 
 - [ ] List awards that Enroute has won
+- [ ] Website/Google Play: Point out that maps are updated daily!
 
 
 # New Features
 
-- [ ] Add a monitor feature to Settings/Data connection, which would be useful for debugging.
+- [ ] Add a monitor feature to Settings/Data connection, which would be helpful for debugging.
 - [ ] No decent menu entries under macOS
 - [ ] Support Google Plus Codes
 - [ ] Show NOTAM airspaces.
