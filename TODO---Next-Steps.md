@@ -32,7 +32,7 @@
 - [ ] No decent menu entries under macOS
 - [ ] Support Google Plus Codes
 - [ ] Show NOTAM airspaces.
-- [ ] Indicator that maps are being loaded
+- [x] Indicator that maps are being loaded
 - [ ] Exit app on double 'back.'
 - [ ] https://www.qt.io/blog/qt-for-android-storage-updates
 - [ ] Show the list of traffic on the info page
