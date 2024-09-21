@@ -20,7 +20,7 @@
 ## Propaganda
 
 - [ ] List awards that Enroute has won
-- [ ] Website/Google Play: Point out that maps are updated daily!
+- [ ] Google Play: Point out that maps are updated daily!
 
 
 # New Features
