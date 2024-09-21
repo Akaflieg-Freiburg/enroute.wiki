@@ -3,7 +3,6 @@
 ## Known issues
 
 - [ ] Cleanup ShareActivity JAVA code
-- [ ] Waypoint Library page: The textfield "Filter" should filter items as we type.
 - [ ] W enroute_flight_navigation: qrc:/qml/dialogs/WaypointEditor.qml:121:13: QML WordWrappingItemDelegate: Binding loop detected for property "implicitHeight"
 - [ ] qrc:/qml/dialogs/WaypointDescription.qml:394:13: QML ColumnLayout: Layout polish loop detected for QQuickColumnLayout(0x6000268fe2b0, parent=0x60000d789e80, geometry=0,0 512x198). Aborting after two iterations. 
 - [ ] Dialog "Import Waypoint Data" - must use global dialog loader
