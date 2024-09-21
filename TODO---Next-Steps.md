@@ -4,7 +4,6 @@
 
 - [ ] Cleanup ShareActivity JAVA code
 - [ ] Waypoint Library page: The textfield "Filter" should filter items as we type.
-- [ ] Use proper concurrency for TripKit import
 - [ ] W enroute_flight_navigation: qrc:/qml/dialogs/WaypointEditor.qml:121:13: QML WordWrappingItemDelegate: Binding loop detected for property "implicitHeight"
 - [ ] qrc:/qml/dialogs/WaypointDescription.qml:394:13: QML ColumnLayout: Layout polish loop detected for QQuickColumnLayout(0x6000268fe2b0, parent=0x60000d789e80, geometry=0,0 512x198). Aborting after two iterations. 
 - [ ] Dialog "Import Waypoint Data" - must use global dialog loader
@@ -15,7 +14,6 @@
 
 ## Build System
 
-- [ ] Fix flathub linter warnings
 - [ ] Cleanup messy CMake files
 - [ ] Fix speech problems on flathub
 
@@ -32,7 +30,6 @@
 - [ ] No decent menu entries under macOS
 - [ ] Support Google Plus Codes
 - [ ] Show NOTAM airspaces.
-- [x] Indicator that maps are being loaded
 - [ ] Exit app on double 'back.'
 - [ ] https://www.qt.io/blog/qt-for-android-storage-updates
 - [ ] Show the list of traffic on the info page
