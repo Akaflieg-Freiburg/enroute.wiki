@@ -14,6 +14,7 @@
 
 - [ ] Cleanup messy CMake files
 - [ ] Fix speech problems on flathub
+- [ ] Use fastlane to upload Android/macOS/iOS binaries.
 
 
 ## Propaganda
