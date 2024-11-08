@@ -19,7 +19,6 @@
 
 ## Propaganda
 
-- [ ] List awards that Enroute has won
 - [ ] Google Play: Point out that maps are updated daily!
 
 
