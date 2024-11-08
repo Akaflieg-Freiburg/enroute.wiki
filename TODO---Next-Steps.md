@@ -32,7 +32,6 @@
 - [ ] Exit app on double 'back.'
 - [ ] https://www.qt.io/blog/qt-for-android-storage-updates
 - [ ] Show the list of traffic on the info page
-- [ ] Consider air humidity when computing density height
 - [ ] Check if there is something I can do with https://www.eurocontrol.int/service/european-ais-database or https://www.ead.eurocontrol.int/cms-eadbasic/opencms/en/login/ead-basic/
 
 
