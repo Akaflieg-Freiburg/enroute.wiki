@@ -37,7 +37,6 @@
 
 ## Optimizations/Cleanup
 
-- [ ] METAR/TAF rewrite
 - [ ] Use new QML Global Object
   - [ ] Use global toast
   - [ ] Use global dialog loader
